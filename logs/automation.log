@@ -1,0 +1,16 @@
+12:25:14.528 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lenovo\AppData\Local\Temp\testng-eclipse--459562218\testng-customsuite.xml
+
+12:25:14.562 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+12:25:26.982 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@7a22a3c2: 47 ms
+12:25:26.983 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@f4cfd90: 1 ms
+12:25:26.987 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@71dfcf21: 4 ms
+12:25:26.991 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@22367b8: 4 ms
+12:25:26.996 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@385e36d4: 4 ms
+12:25:26.996 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2fc2a205: 0 ms
+13:39:14.376 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Lenovo\Desktop\SeliniumProjects\OpenCart\testng.xml
+
+13:39:17.820 [main] INFO  testCase.TC_001AccountRegistration - *********** Starting TC_001AccountRegistrationPage************ 
+13:39:18.376 [main] INFO  testCase.TC_001AccountRegistration - *********Provides all details *****
+13:39:19.984 [main] INFO  testCase.TC_001AccountRegistration - *********** Finished TC_001AccountRegistrationPage************ 
